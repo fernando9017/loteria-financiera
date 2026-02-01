@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>🎴 Lotería Financiera Mexicana</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🎴 LOTERÍA FINANCIERA</h1>
+            <p class="subtitle">¡El que no arriesga, no gana!</p>
+        </header>
+
+        <!-- Main Card Display -->
+        <div class="card-display" id="cardDisplay">
+            <div class="card" id="currentCard">
+                <div class="card-inner">
+                    <div class="card-number" id="cardNumber">0</div>
+                    <div class="card-emoji" id="cardEmoji">🎴</div>
+                    <div class="card-title" id="cardTitle">¡Toca para jugar!</div>
+                </div>
+                <div class="card-phrase" id="cardPhrase">La suerte satisface a quien la persigue</div>
+            </div>
+        </div>
+
+        <!-- Grito Button -->
+        <button class="grito-btn" id="gritoBtn">
+            <span class="grito-text">¡CORRE!</span>
+            <span class="grito-sub">Siguiente carta</span>
+        </button>
+
+        <!-- Mini Board -->
+        <div class="board-section">
+            <h3>📋 Tu Tabla <span id="markedCount">0</span>/16</h3>
+            <div class="mini-board" id="miniBoard"></div>
+            <button class="new-board-btn" id="newBoardBtn">🔄 Nueva Tabla</button>
+        </div>
+
+        <!-- History -->
+        <div class="history-section">
+            <h3>📜 Cartas Cantadas</h3>
+            <div class="history" id="history"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>Hecho con 🌮 por <a href="https://github.com/fernando9017">ProfeGDL</a></p>
+            <p class="disclaimer">No es consejo financiero, es puro meme 😂</p>
+        </footer>
+    </div>
+
+    <!-- Win Modal -->
+    <div class="modal" id="winModal">
+        <div class="modal-content">
+            <div class="modal-emoji">🎉</div>
+            <h2>¡LOTERÍA!</h2>
+            <p>¡Completaste tu tabla!</p>
+            <button class="modal-btn" id="playAgainBtn">🔄 Jugar de Nuevo</button>
+        </div>
+    </div>
+
+    <!-- Audio for effects -->
+    <audio id="gritoSound" src="data:audio/wav;base64,UklGRl9vT19teleWF2LBVAgIAAABAGCAA=" preload="auto"></audio>
+
+    <script src="js/cards.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
